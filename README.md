@@ -37,29 +37,6 @@ Este projeto foi desenvolvido como parte do **Desafio 03: Desenvolva um portfól
 
 ---
 
-## 🧩 Estrutura de Pastas
-
-src/ 
-├── App.jsx 
-├── main.jsx 
-├── components/ 
-│ ├── Header.jsx 
-│ ├── Hero.jsx 
-│ ├── BlogCard.jsx 
-│ ├── ProjectItem.jsx 
-│ └── Footer.jsx
-public/ 
-├── img1.svg 
-├── img2.svg 
-├── img3.svg 
-├── icons/ 
-│ ├── face.svg 
-│ ├── inst.svg 
-│ ├── twt.svg 
-│ └── link.svg 
-└── resumo.pdf
-
-
 ## 📄 Recurso Adicional
 Foi adicionado um botão de **download do resumo profissional (resumo.pdf)** no componente `Hero.jsx`.  
 O arquivo `resumo.pdf` está localizado na pasta `public`, e o projeto está associado ao **RID: 213995**.
